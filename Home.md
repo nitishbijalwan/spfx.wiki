@@ -1,4 +1,6 @@
 # Upgrade npm on windows
+Courtesy [https://github.com/felixrieseberg/npm-windows-upgrade](https://github.com/felixrieseberg/npm-windows-upgrade)
+
 Run PowerShell as Administrator
 
 ```Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force```
